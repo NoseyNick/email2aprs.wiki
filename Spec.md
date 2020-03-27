@@ -1,0 +1,49 @@
+# Spec
+
+Licensed hams go through some sort of pre-verification to prove they ARE
+a ham, and are then given the ability to generate as many **TOKEN**s as they
+wish (within reason). Each **TOKEN** implies:
+
+* (pre-verified) CALL with (optional) -SSID suffix
+* (optional) Object to update (otherwise will update location of CALL-SSID itself)
+* [type A] an optional fixed APRS "comment" **OR**
+* [type B] a flag asserting that FREEFORM APRS "comment" is allowed+legal
+* Perhaps a hint as to what type of device is being used / what parsers to use
+* Perhaps a rate limit, to ensure **TOKEN** isn't abused to spam APRS(-IS)
+* Perhaps some other options / presets
+
+**TOKEN**s later revocable at short notice by that ham (EG if abused / obsolete)
+
+Spec could later be extended so **TOKEN**s can be used for other gates / non-APRS purposes?
+
+Email to e2a-**CALL**@**domain.tbd** is expected to have a **TOKEN** in the
+body, probably useful for the 3 "preset messages" provided by inreach devices.
+Might be triggered by a non-ham, might have been gone via mailing-lists and/or
+been forwarded through various other 3rd parties but will still be sent "from" the
+licensed ham's call, and the licensed ham is still the "responsible
+party" for any legal/licensing purposes (particularly responsible for making
+sure any use by non-hams is legal in their jurisdiction).
+
+Email to e2a-**CALL**-**TOKEN**@**domain.tbd** obviously doesn't need a **TOKEN**
+in the body, might be useful for **LICENSED HAMS ONLY** for the "type B"
+where freeform "comment" can appear in the body for forwarding in APRS
+comment. Could be used in the 3 "preset" messages or could be put in the
+address book on the device for use in "freeform" (but
+paid/premium/quota'd) messages. If a freeform "comment" is being used,
+it should probably be carefully delimited to avoid dangerous/expensive
+URLs accidentally leaking onto APRS(-IS) even if the URL syntax has been
+changed at zero notice by inreach / other sat providers.
+
+"Object to update" is useful for one ham to update multiple objects like
+"first marathon runner", "last marathon runner", "need supplies here"
+rather than just "**CALL** is here".
+
+**TOKEN** needs to be short enough to not eat TOO many of your 160 char
+limit, but long+secure+unique enough to avoid spoofing /
+dictionary-attack possibilities. Realistically they're not for typing by
+hand, but for copying+pasting into "preset messages" or address book.
+
+I'm looking at gating to APRS (specifically APRS-IS), so some care has to be taken
+to make sure a ham is either directly responsible for the transmissions,
+or for understanding all local law / ham regulations for forwarding any
+3rd-party traffic.
