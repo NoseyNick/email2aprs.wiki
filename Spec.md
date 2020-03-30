@@ -47,3 +47,7 @@ I'm looking at gating to APRS (specifically APRS-IS), so some care has to be tak
 to make sure a ham is either directly responsible for the transmissions,
 or for understanding all local law / ham regulations for forwarding any
 3rd-party traffic.
+
+## Later considerations:
+
+We will need to think about APRS **symbols** - can presumably also implied by **TOKEN**
