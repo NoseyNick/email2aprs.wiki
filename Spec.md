@@ -51,3 +51,5 @@ or for understanding all local law / ham regulations for forwarding any
 ## Later considerations:
 
 We will need to think about APRS **symbols** - can presumably also implied by **TOKEN**
+
+Position Ambiguity (EG for privacy reasons?) might be implied by **TOKEN** as well
