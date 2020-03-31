@@ -1,6 +1,19 @@
 # Useful links:
 
-[APRS101](https://tapr.org/pdf/APRS101.pdf) describes all the relevant packet formats. Probably safest to ignore MIC-E and pay more attention to standard Position / Object / Item formats
+[APRS101](https://tapr.org/pdf/APRS101.pdf) describes all the relevant packet formats.
+* Probably safest to ignore compressed / MIC-E and pay more attention to standard Position / Object / Item formats
+* DDHHMMz time format or HHMMSSh? (both Zulu) (p22)
+* Decimal degree LatLons need converting to Degrees and Decimal minutes ddmm.hhN/dddmm.hhW (p24)
+* Consider position ambiguity? (make this a per-**TOKEN** param too?)
+* ... and symbols (ditto) (p104)
+* Don't think we care about altitude (at least not from this set of GPS/iridium devices)
+* Nor Course and Speed, Power/Height/Gain, or any of the other "APRS Data Extensions"
+* Regular position report "!" without timestamp, "/" with timestamp (p23 + p32)
+* "=" without / "@" with timestamp if we ever support APRS messaging (p32)
+* ";" + 9-char space-padded ObjName + "*" + Time + dPositionReport - Objects (p58)
+* ")" + 3..9-char ItenName + "!" + PositionReport - Items (p59)
+* Consider Messages (p71) later?
+* Do we need to answer IGATE queries with "<IGATE,MSG_CNT=n,LOC_CNT=n" (p77)?
 
 [APRS1.1 addendum](http://www.aprs.org/aprs11.html) gives some short notes on APRS-IS
 
