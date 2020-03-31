@@ -1,8 +1,8 @@
 # Spec
 
 Licensed hams go through some sort of pre-verification to prove they ARE
-a ham, and are then given the ability to generate as many **TOKEN**s as they
-wish (within reason). Each **TOKEN** implies:
+a ham **(TBD)**, and are then given the ability to generate as many **TOKEN**s as they
+wish (within reason, mechanism **TBD** but probably a web page). Each **TOKEN** implies:
 
 * (pre-verified) CALL with (optional) -SSID suffix
 * (optional) Object to update (otherwise will update location of CALL-SSID itself)
@@ -10,6 +10,8 @@ wish (within reason). Each **TOKEN** implies:
 * [type B] a flag asserting that FREEFORM APRS "comment" is allowed+legal
 * Perhaps a hint as to what type of device is being used / what parsers to use
 * Perhaps a rate limit, to ensure **TOKEN** isn't abused to spam APRS(-IS)
+* Perhaps requested position ambiguity
+* Perhaps an APRS symbol to use
 * Perhaps some other options / presets
 
 **TOKEN**s later revocable at short notice by that ham (EG if abused / obsolete)
