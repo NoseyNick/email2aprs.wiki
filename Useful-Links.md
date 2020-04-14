@@ -25,3 +25,11 @@ All relevant: [Connecting](http://aprs-is.net/Connecting.aspx) to APRS-IS,
 [APRS Messaging](http://www.aprs.org/aprs-messaging.html) describes a number of $X-to-APRS and APRS-to-$X gateways including email-to-APRS but says "[...] SMTP Email to the end APRS User in the field via his radio is the one remaining un-fulfilled link in the Universal Ham Radio Text Messaging System". Apparently "The fundamental obstruction to this simple yet powerful capability is simply the need for security and filters to protect the RF links from overload, possible abuse, and inappropriate material and spam". Our system of "pre-verified ham responsible for generation / maintenance of **TOKEN**s" would appear to solve almost all of the above, or combined with rate-limits probably all of the above?
 
 We're not quite an igate as such, but some of [Hessu's IGATE-HINTS](https://github.com/hessu/aprsc/blob/master/doc/IGATE-HINTS.md) might be relevant?
+
+## Some possible symbol sets:
+
+We're not trying to be an APRS Map, however assuming we want users to be able to pick a symbol for their Location/Objects, we may wish to use:
+
+* [Arguably the official symbol set](http://wa8lmf.net/aprs/APRS_symbols.htm) in a few different formats (APRSplus/UIpoint/UIview=BMP/GIF, FINDU=PNG/GIF, tiled)
+* [Hessu's APRS.fi](https://github.com/hessu/aprs-symbols) symbols - Public Domain / CC / "please provide a pointer to the source" (PNG, various sizes, tiled) - see also the corresponding machine-readable [symbol index](https://github.com/hessu/aprs-symbol-index)
+* [APRS Direct FAQ](https://www.aprsdirect.com/faq/list) has a symbol set free to use "mention on your website that the symbols are provided by APRS Direct". Seems to be individual PNGs or SVGs
