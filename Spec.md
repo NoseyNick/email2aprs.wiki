@@ -43,7 +43,15 @@ rather than just "**CALL** is here".
 **TOKEN** needs to be short enough to not eat TOO many of your 160 char
 limit, but long+secure+unique enough to avoid spoofing /
 dictionary-attack possibilities. Realistically they're not for typing by
-hand, but for copying+pasting into "preset messages" or address book.
+hand, but for copying+pasting into "preset messages" or address book, but
+in case they are ever typed on the GPS unit itself, users would prefer NOT
+to have too much of a mixture of upper/lower/digits/symbols which require
+lots of switching between keyboards. First proposal: Something like "etoa-",
+followed by 10 lowercase letters, EG "etoa-fwttekjhag"? These may
+occasionally randomly contain rude words, however are never gated to APRS so
+should not break any rules/regs. They are a secret shared between the gateway,
+the licensed amateur, and the GPS owner/user, and can always be discarded and
+regenerated if they cause offence.
 
 I'm looking at gating to APRS (specifically APRS-IS), so some care has to be taken
 to make sure a ham is either directly responsible for the transmissions,
