@@ -1,3 +1,12 @@
+# Intro
+
+We wish to create a gateway between inreach :tm: and other GPS device emails,
+and the APRS network (specifically APRS-IS). The intention is that affordable
+consumer iridium/GPS devices can (indirectly) beacon to
+[aprs.fi](http://aprs.fi/),
+[APRSDirect](aprsdirect.com),
+and other APRS maps.
+
 # Spec
 
 Licensed hams go through some sort of pre-verification to prove they ARE
@@ -18,7 +27,7 @@ wish (within reason, mechanism **TBD** but probably a web page). Each **TOKEN** 
 
 Spec could later be extended so **TOKEN**s can be used for other gates / non-APRS purposes?
 
-Email to e2a-**CALL**@**domain.tbd** is expected to have a **TOKEN** in the
+Email to etoa-**CALL**@**domain.fict** (TBD) is expected to have a **TOKEN** in the
 body, probably useful for the 3 "preset messages" provided by inreach devices.
 Might be triggered by a non-ham, might have been gone via mailing-lists and/or
 been forwarded through various other 3rd parties but will still be sent "from" the
@@ -26,7 +35,7 @@ licensed ham's call, and the licensed ham is still the "responsible
 party" for any legal/licensing purposes (particularly responsible for making
 sure any use by non-hams is legal in their jurisdiction).
 
-Email to e2a-**CALL**-**TOKEN**@**domain.tbd** obviously doesn't need a **TOKEN**
+Email to etoa-**TOKEN**@**domain.fict** obviously doesn't need a **TOKEN**
 in the body, might be useful for **LICENSED HAMS ONLY** for the "type B"
 where freeform "comment" can appear in the body for forwarding in APRS
 comment. Could be used in the 3 "preset" messages or could be put in the
@@ -40,6 +49,13 @@ changed at zero notice by inreach / other sat providers.
 "first marathon runner", "last marathon runner", "need supplies here"
 rather than just "**CALL** is here".
 
+I'm looking at gating to APRS (specifically APRS-IS), so some care has to be taken
+to make sure a ham is either directly responsible for the transmissions,
+or for understanding all local law / ham regulations for forwarding any
+3rd-party traffic.
+
+## TOKENs
+
 **TOKEN** needs to be short enough to not eat TOO many of your 160 char
 limit, but long+secure+unique enough to avoid spoofing /
 dictionary-attack possibilities. Realistically they're not for typing by
@@ -52,11 +68,6 @@ occasionally randomly contain rude words, however are never gated to APRS so
 should not break any rules/regs. They are a secret shared between the gateway,
 the licensed amateur, and the GPS owner/user, and can always be discarded and
 regenerated if they cause offence.
-
-I'm looking at gating to APRS (specifically APRS-IS), so some care has to be taken
-to make sure a ham is either directly responsible for the transmissions,
-or for understanding all local law / ham regulations for forwarding any
-3rd-party traffic.
 
 ## Later considerations:
 
