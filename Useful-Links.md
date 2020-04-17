@@ -34,6 +34,8 @@ We're not trying to be an APRS Map, however assuming we want users to be able to
 * [Hessu's APRS.fi](https://github.com/hessu/aprs-symbols) symbols - Public Domain / CC / "please provide a pointer to the source" (PNG, various sizes, tiled) - see also the corresponding machine-readable [symbol index](https://github.com/hessu/aprs-symbol-index)
 * [APRS Direct FAQ](https://www.aprsdirect.com/faq/list) has a symbol set free to use "mention on your website that the symbols are provided by APRS Direct". Seems to be individual PNGs or SVGs
 
+## inReach device notes
+
 With an inReach device there are 3 ways to set a message:
 * On the account web page linked to the device.  This is for pre-set messages to pre-set recipients.  These messages are unlimited and "free" to use.
 * On the Earthmate app on a smartphone paired to the device.  This is for free-form messages.  If the number of free-form messages goes over an allotted number there is a per-message fee.
@@ -44,4 +46,3 @@ The device 4 virtual keyboards (all keyboards have a space key):
 * A through Z
 * 0 through 9 plus ()+-=#$/&@'"!,?.
 * 0 through 9 plus {}<>{}|\~_^`*%:;
-
