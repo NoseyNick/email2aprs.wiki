@@ -69,6 +69,17 @@ should not break any rules/regs. They are a secret shared between the gateway,
 the licensed amateur, and the GPS owner/user, and can always be discarded and
 regenerated if they cause offence.
 
+## Date headers and other timestamps
+
+It is not yet clear whether the email "Date:" field contains the actual time
+corresponding to the payload position - if there are delays caused by coverage
+issues, network delays, SMS gateway delays, can we expect the time+position to
+match, or are we getting the timestamp of some later part of the process, EG
+the time the network converts the message to an email?
+
+Can some messages contain multiple conflicting timestamps? Would it be useful
+to extract multiple timestamps and pick (say) the earliest one from a message?
+
 ## Later considerations:
 
 We will need to think about APRS **symbols** - can presumably also implied by **TOKEN**
