@@ -74,3 +74,11 @@ regenerated if they cause offence.
 We will need to think about APRS **symbols** - can presumably also implied by **TOKEN**
 
 Position Ambiguity (EG for privacy reasons?) might be implied by **TOKEN** as well
+
+Garmin URLs within the message can be fetched, and the HTML parsed for a JavaScript/JSON
+version of the position, possibly even including a more useful timestamp? Messages sent
+over SMS DON'T even contain a LatLon, but do contain a shorter URL that redirects to one
+of the pages as above. If a future version of the gateway can spot and fetch those URLs,
+and (at least partially) parse the HTML/JS, more useful info might be available than in
+the email (or especially SMS) itself. Other manufacturers of similar GPS/sat devices may
+also be assumed to have different URLs with different formats on the resultant web pages?
