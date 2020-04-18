@@ -46,3 +46,5 @@ The device 4 virtual keyboards (all keyboards have a space key):
 * A through Z
 * 0 through 9 plus ()+-=#$/&@'"!,?.
 * 0 through 9 plus {}<>{}|\~_^`*%:;
+
+![inReach keyboard](https://raw.githubusercontent.com/NoseyNick/email2aprs/master/docs/keyboard-sm.jpg)
