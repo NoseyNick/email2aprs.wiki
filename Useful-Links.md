@@ -2,16 +2,21 @@
 
 [APRS101](https://tapr.org/pdf/APRS101.pdf) describes all the relevant packet formats.
 * Probably safest to ignore compressed / MIC-E and pay more attention to standard Position / Object / Item formats
-* DDHHMMz time format or HHMMSSh? (both Zulu) (p22)
-* Decimal degree LatLons need converting to Degrees and Decimal minutes ddmm.hhN/dddmm.hhW (p24)
+* Time = DDHHMMz or HHMMSSh? (both Zulu, both 7 chars) (p22)
+* PositionReport = LatLons converted to Degrees and Decimal minutes ddmm.mm[NS]/dddmm.mm[EW]s (/s = symbol, total 8+1+9+1 chars) (p24)
 * Consider position ambiguity? (make this a per-**TOKEN** param too?)
 * ... and symbols (ditto) (p104)
+* Comment = 0-43 chars (ditto)
 * Don't think we care about altitude (at least not from this set of GPS/iridium devices)
 * Nor Course and Speed, Power/Height/Gain, or any of the other "APRS Data Extensions"
-* Regular position report "!" without timestamp, "/" with timestamp (p23 + p32)
-* "=" without / "@" with timestamp if we ever support APRS messaging (p32)
-* ";" + 9-char space-padded ObjName + "*" + Time + dPositionReport - Objects (p58)
-* ")" + 3..9-char ItenName + "!" + PositionReport - Items (p59)
+* "!" + PositionReport + Comment (without timestamp) (p23 + p32)
+* "/" + Time + PositionReport + Comment (p23 + p32)
+* Or "=" without / "@" with timestamp if we ever support APRS messaging (p32)
+* ObjName = 9-char, space-padded, case-sensitive object name.
+* ";" + ObjName + "*" + Time + PositionReport + Comment = Objects (p58)
+* ";" + ObjName + "_" + Time + PositionReport + Comment = Killed Objects (p58)
+* ")" + 3..9-char ItemName + "!" + PositionReport + Comment = Items (p59)
+* ")" + 3..9-char ItemName + "_" + PositionReport + Comment = Killed Items (p59)
 * Consider Messages (p71) later?
 * Do we need to answer IGATE queries with "<IGATE,MSG_CNT=n,LOC_CNT=n" (p77)?
 
